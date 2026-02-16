@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1770830338626,
+      "tag": "0000_sticky_senator_kelly",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1770830412081,
+      "tag": "0001_noisy_monster_badoon",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1770831585938,
+      "tag": "0002_rare_blacklash",
+      "breakpoints": true
+    }
+  ]
+}
